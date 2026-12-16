@@ -380,6 +380,43 @@ img { display: block; max-width: 100%; }
 
 .roles__head p { color: var(--muted); max-width: 30em; font-size: clamp(20px, 1.6vw, 24px); transition-delay: .15s; }
 
+
+.roles__feature {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: 340px;
+  padding: clamp(24px, 4vw, 56px);
+  margin-bottom: 14px;
+  overflow: hidden;
+  background: var(--panel);
+  border-left: 4px solid var(--bronze);
+}
+.roles__feature > img {
+  position: absolute;
+  inset: 0 0 0 auto;
+  z-index: -2;
+  width: 60%;
+  height: 100%;
+  object-fit: cover;
+  filter: var(--photo);
+}
+.roles__feature::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, var(--panel) 30%, rgba(28, 31, 34, .86) 55%, rgba(28, 31, 34, .18));
+}
+.roles__feature-text { min-width: 0; }
+.roles__feature h3 {
+  font: 900 clamp(28px, 4.7vw, 72px)/1.08 var(--display);
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+.roles__feature p { margin-top: 20px; color: var(--bronze); font-size: clamp(18px, 1.8vw, 26px); }
+
 .rank {
   list-style: none;
   padding: 0;
@@ -400,7 +437,7 @@ img { display: block; max-width: 100%; }
   box-shadow: inset 0 0 0 1px var(--line);
 }
 
-.role:nth-child(1), .role:nth-child(6) { grid-column: span 2; }
+.role--priority { grid-column: span 2; }
 
 .role img {
   position: absolute;
@@ -422,6 +459,7 @@ img { display: block; max-width: 100%; }
 }
 
 .role span {
+  overflow-wrap: anywhere;
   font: 800 clamp(22px, 1.9vw, 30px)/1.1 var(--display);
   text-transform: uppercase;
   letter-spacing: .01em;
@@ -598,8 +636,10 @@ img { display: block; max-width: 100%; }
   .roles__head > *, .faq__inner > * { min-width: 0; }
   .action { padding: 18px 24px 18px 20px; font-size: 18px; }
   .ticker span { font-size: 22px; }
+  .roles__feature { min-height: 280px; }
+  .roles__feature > img { width: 100%; opacity: .4; }
   .rank { grid-auto-rows: 200px; gap: 10px; }
-  .role:nth-child(1), .role:nth-child(6) { grid-column: span 2; }
+  .role--priority { grid-column: span 1; }
   .role { padding: 16px; min-width: 0; }
   .role span { overflow-wrap: anywhere; }
   .role--text::after { top: 16px; left: 16px; }
