@@ -1,0 +1,15 @@
+name = "sparta-contact"
+main = "telegram-worker.mjs"
+compatibility_date = "2026-12-16"
+
+[vars]
+ALLOWED_ORIGIN = "https://dmtrvrnv.github.io"
+FORM_ENABLED = "false"
+CONSENT_VERSION = ""
+
+[[ratelimits]]
+name = "CONTACT_RATE_LIMITER"
+namespace_id = "1001"
+simple = { limit = 5, period = 60 }
+
+# TELEGRAM_BOT_TOKEN и TELEGRAM_CHAT_ID добавляются как secrets.

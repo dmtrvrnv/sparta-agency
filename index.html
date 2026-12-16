@@ -41,7 +41,7 @@
         <a href="#roles">Направления</a>
         <a href="#path">Путь</a>
         <a href="#faq">Вопросы</a>
-        <a href="#contacts">Контакты</a>
+        <a href="#contact">Контакты</a>
       </nav>
     </div>
   </header>
@@ -55,7 +55,7 @@
         <h1 class="hero__title" id="hero-title" aria-label="Спарта"><span aria-hidden="true" style="--n:0">С</span><span aria-hidden="true" style="--n:1">П</span><span aria-hidden="true" style="--n:2">А</span><span aria-hidden="true" style="--n:3">Р</span><span aria-hidden="true" style="--n:4">Т</span><span aria-hidden="true" style="--n:5">А</span></h1>
         <p class="hero__sub">Рекрутинговое агентство</p>
         <p class="hero__lead">Честно обсуждаем условия, учитываем ваши пожелания и остаёмся на связи на каждом этапе.</p>
-        <a class="action" href="#roles">Посмотреть направления</a>
+        <a class="action" href="#contact">Обсудить ваш вопрос</a>
       </div>
       <div class="ticker" aria-hidden="true">
         <div class="ticker__row">
@@ -211,11 +211,38 @@
       </div>
     </section>
 
-    <section class="outro" aria-label="Завершение">
+    <section class="outro outro--contact" id="contact" aria-labelledby="contact-title">
       <div class="outro__media" aria-hidden="true"><img src="img/winter-rank.jpg" alt="" loading="lazy"></div>
-      <div class="wrap outro__inner">
-        <p class="outro__big reveal">Спарта</p>
-        <a class="action reveal" href="#roles">К направлениям</a>
+      <div class="wrap contact__inner">
+        <div class="contact__intro">
+          <h2 class="h2" id="contact-title">Обратная<br>связь</h2>
+          <p>Оставьте контакты — обсудим ваши вопросы, опыт и пожелания.</p>
+          <div class="contact__direct">
+            <span>Или позвоните нам</span>
+            <a href="tel:+79221576891">+7 (922) 157-68-91</a>
+          </div>
+        </div>
+        <form class="contact__form" id="contact-form" method="post" action="#contact" aria-describedby="contact-status">
+          <label for="contact-name">Как к вам обращаться
+            <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Ваше имя" minlength="2" maxlength="80" required>
+          </label>
+          <label for="contact-phone">Телефон для связи
+            <input id="contact-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" maxlength="30" required aria-describedby="phone-hint">
+            <span class="contact__hint" id="phone-hint">Укажите номер с кодом страны.</span>
+          </label>
+          <label for="contact-message">Ваш вопрос <span class="contact__optional">(необязательно)</span>
+            <textarea id="contact-message" name="message" placeholder="Что вы хотели бы обсудить?" rows="3" maxlength="500" aria-describedby="message-hint"></textarea>
+          </label>
+          <p class="contact__hint" id="message-hint">Не указывайте паспортные данные и сведения о здоровье.</p>
+          <div class="contact__trap" aria-hidden="true"><label>Оставьте поле пустым<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+          <label class="contact__consent" id="contact-consent-row" hidden>
+            <input id="contact-consent" name="consent" type="checkbox" required disabled>
+            <span>Даю <a id="consent-link">согласие на обработку персональных данных</a> и ознакомлен с <a id="privacy-link">политикой обработки персональных данных</a>.</span>
+          </label>
+          <button class="action contact__submit" type="submit" disabled>Отправить заявку</button>
+          <p class="contact__status" id="contact-status" role="status" aria-live="polite">Форма пока недоступна. Вы можете связаться с нами по телефону.</p>
+          <noscript><p class="contact__hint">Для отправки заявки включите JavaScript.</p></noscript>
+        </form>
       </div>
     </section>
   </main>
@@ -241,5 +268,6 @@
   </footer>
 
   <script src="main.js" defer></script>
+  <script src="contact.js" defer></script>
 </body>
 </html>
