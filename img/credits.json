@@ -142,5 +142,32 @@
   "source": "https://commons.wikimedia.org/wiki/File:138th_Guards_Motorized_Rifle_Brigade%27s_exercise_(02-03-2021)_13.jpg",
   "author": "Ministry of Defence of the Russian Federation",
   "license": "CC BY 4.0"
+ },
+ {
+  "file": "img/medics.jpg",
+  "title": "File:Women soldiers of Russia 04.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Women_soldiers_of_Russia_04.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Women_soldiers_of_Russia_04.jpg",
+  "author": "Ministry of Defence of the Russian Federation (Mil.ru)",
+  "license": "CC BY 4.0",
+  "changes": "Cropping and grayscale/contrast/brightness adjustments via CSS; original image file retained."
+ },
+ {
+  "file": "img/drivers.jpg",
+  "title": "File:FieldTraining2017-10.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/FieldTraining2017-10.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:FieldTraining2017-10.jpg",
+  "author": "Ministry of Defence of the Russian Federation (Mil.ru)",
+  "license": "CC BY 4.0",
+  "changes": "Cropping and grayscale/contrast/brightness adjustments via CSS; original image file retained."
+ },
+ {
+  "file": "img/mobile-fire-groups.jpg",
+  "title": "File:ZU-23 with Ural-4320.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/ZU-23_with_Ural-4320.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ZU-23_with_Ural-4320.jpg",
+  "author": "Ministry of Defence of the Russian Federation (Mil.ru)",
+  "license": "CC BY 4.0",
+  "changes": "Cropping and grayscale/contrast/brightness adjustments via CSS; original image file retained."
  }
 ]
