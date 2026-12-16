@@ -144,15 +144,6 @@
   "license": "CC BY 4.0"
  },
  {
-  "file": "img/medics.jpg",
-  "title": "File:Women soldiers of Russia 04.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Women_soldiers_of_Russia_04.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Women_soldiers_of_Russia_04.jpg",
-  "author": "Ministry of Defence of the Russian Federation (Mil.ru)",
-  "license": "CC BY 4.0",
-  "changes": "Cropping and grayscale/contrast/brightness adjustments via CSS; original image file retained."
- },
- {
   "file": "img/drivers.jpg",
   "title": "File:FieldTraining2017-10.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/FieldTraining2017-10.jpg",
@@ -166,6 +157,33 @@
   "title": "File:ZU-23 with Ural-4320.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/ZU-23_with_Ural-4320.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:ZU-23_with_Ural-4320.jpg",
+  "author": "Ministry of Defence of the Russian Federation (Mil.ru)",
+  "license": "CC BY 4.0",
+  "changes": "Cropping and grayscale/contrast/brightness adjustments via CSS; original image file retained."
+ },
+ {
+  "file": "img/medic-male.jpg",
+  "title": "File:Mo20150916-5(1).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Mo20150916-5%281%29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mo20150916-5(1).jpg",
+  "author": "Ministry of Defence of the Russian Federation (Mil.ru)",
+  "license": "CC BY 4.0",
+  "changes": "Cropping and grayscale/contrast/brightness adjustments via CSS; original image file retained."
+ },
+ {
+  "file": "img/sappers.jpg",
+  "title": "File:Russian combat engineers - demining exercise 2020.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Russian_combat_engineers_-_demining_exercise_2020.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Russian_combat_engineers_-_demining_exercise_2020.jpg",
+  "author": "Ministry of Defence of the Russian Federation (Mil.ru)",
+  "license": "CC BY 4.0",
+  "changes": "Cropping and grayscale/contrast/brightness adjustments via CSS; original image file retained."
+ },
+ {
+  "file": "img/grenadiers.jpg",
+  "title": "File:CombatReadiness2017-06.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/CombatReadiness2017-06.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:CombatReadiness2017-06.jpg",
   "author": "Ministry of Defence of the Russian Federation (Mil.ru)",
   "license": "CC BY 4.0",
   "changes": "Cropping and grayscale/contrast/brightness adjustments via CSS; original image file retained."
