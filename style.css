@@ -289,6 +289,12 @@ img { display: block; max-width: 100%; }
   transform: translateX(-24px);
 }
 
+.tenet__word--long {
+  font-size: clamp(32px, 3.8vw, 60px);
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+
 .tenet p {
   margin-top: 22px;
   max-width: 26em;
@@ -333,7 +339,8 @@ img { display: block; max-width: 100%; }
 /* Полоса с девизом */
 .band {
   position: relative;
-  min-height: 100svh;
+  min-height: clamp(280px, 42svh, 460px);
+  padding: 64px 0;
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -361,7 +368,7 @@ img { display: block; max-width: 100%; }
 .band__quote .w.lit.accent { color: var(--bronze); }
 
 /* Направления */
-.roles { padding: clamp(110px, 14vw, 200px) 0; }
+.roles { padding: clamp(48px, 6vw, 80px) 0 clamp(90px, 10vw, 150px); }
 
 .roles__head {
   display: grid;
@@ -560,6 +567,10 @@ img { display: block; max-width: 100%; }
 .foot { border-top: 1px solid var(--line); padding: 40px 0 30px; color: var(--muted); }
 .foot__inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
 .foot p { font-size: 16px; }
+.foot__contact { display: flex; flex-direction: column; gap: 6px; }
+.foot__contact h2 { font: 400 16px/1.4 var(--body); }
+.foot__contact a { font: 700 clamp(20px, 2vw, 28px)/1.4 var(--body); color: var(--text); text-decoration: none; white-space: nowrap; }
+.foot__contact a:hover { color: var(--bronze); }
 .foot__credits { margin-top: 26px; font-size: 14px; }
 .foot__credits summary { cursor: pointer; color: #8b8e8c; }
 .foot__credits p { margin-top: 10px; font-size: 14px; max-width: 70em; }
@@ -571,6 +582,7 @@ img { display: block; max-width: 100%; }
   .tenets { grid-template-columns: 1fr; gap: 0; }
   .tenets__photo { position: relative; top: 0; order: -1; aspect-ratio: 16 / 10; margin-bottom: 20px; }
   .tenet { min-height: 0; }
+  .tenet__word--long { font-size: clamp(30px, 5.3vw, 58px); }
   .rank { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 260px; }
 }
 
@@ -580,17 +592,22 @@ img { display: block; max-width: 100%; }
   .nav { display: none; }
   .top__inner { height: 64px; }
   .hero__text { padding-top: 110px; }
+  .hero__title, .outro__big { font-size: clamp(64px, 17vw, 130px); }
   .hero__sub { letter-spacing: .22em; }
+  .h2 { font-size: clamp(32px, 9.5vw, 60px); }
+  .roles__head > *, .faq__inner > * { min-width: 0; }
   .action { padding: 18px 24px 18px 20px; font-size: 18px; }
   .ticker span { font-size: 22px; }
   .rank { grid-auto-rows: 200px; gap: 10px; }
   .role:nth-child(1), .role:nth-child(6) { grid-column: span 2; }
-  .role { padding: 16px; }
+  .role { padding: 16px; min-width: 0; }
+  .role span { overflow-wrap: anywhere; }
   .role--text::after { top: 16px; left: 16px; }
   .path { height: 560vh; }
   .path__pin { padding-top: 96px; }
   .track { gap: 18px; padding-top: 30px; }
   .track li { width: calc(100vw - 60px); }
+  .track h3 { font-size: clamp(24px, 6.5vw, 34px); overflow-wrap: anywhere; }
 }
 
 @media (hover: none) {
@@ -601,4 +618,25 @@ img { display: block; max-width: 100%; }
   .grain, .hero__media img, .hero__title span, .hero__sub, .hero__lead, .action, .ticker__row { animation: none !important; }
   .js .reveal, .js .rank .role { opacity: 1; transform: none; transition: none; }
   .tenets__photo img { transition: none; }
+}
+
+/* На невысоких экранах шаги читаются обычной прокруткой, без обрезки текста. */
+@media (max-height: 780px) {
+  .path { height: auto; padding: 72px 0; }
+  .path__pin { position: relative; height: auto; padding-top: 0; overflow: visible; }
+  .path__count, .path__bar { display: none; }
+  .track {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px 32px;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding: 40px var(--gutter) 0;
+  }
+  .track li { width: auto; min-width: 0; opacity: 1; }
+  .track h3 { font-size: clamp(24px, 3vw, 42px); overflow-wrap: anywhere; }
+}
+
+@media (max-height: 780px) and (max-width: 760px) {
+  .track { grid-template-columns: 1fr; }
 }

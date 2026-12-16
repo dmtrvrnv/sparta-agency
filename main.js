@@ -77,6 +77,11 @@ document.documentElement.classList.add('js');
     }
 
     // путь
+    if (getComputedStyle(pin).position !== 'sticky') {
+      track.style.transform = 'none';
+      cards.forEach((c) => c.classList.add('is-on'));
+      return;
+    }
     const pr = path.getBoundingClientRect();
     const span = pr.height - pin.offsetHeight;
     const p = Math.min(1, Math.max(0, -pr.top / span));
